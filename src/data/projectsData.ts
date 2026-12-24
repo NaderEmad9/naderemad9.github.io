@@ -8,23 +8,23 @@ import loganalyzerImg from '../Assets/loganalyzer.png';
 export const projectsData = [
   {
     title: 'BugAway',
-    description: 'A comprehensive bug tracking app built with Flutter, featuring task assignment, project organization, real-time chat, notifications, and Firebase integration.',
-    technologies: ['Flutter', 'Dart', 'Firebase', 'Firestore', 'State Management', 'Local Notifications', 'Real-time Chat'],
-    githubUrl: 'https://github.com/NaderEmad9/BugAway',
-    liveUrl: '#',
+    description: 'A field app for pest-control crews, built by a team of five. My part: the PDF reports, the photo screens and photo storage, the storage of signatures, and the record of materials used.',
+    technologies: ['Flutter', 'Dart', 'Firebase', 'Cubit', 'Clean Architecture', 'PDF Reports'],
+    githubUrl: '',
+    liveUrl: '',
     image: bugawayImg
   },
   {
     title: 'Task Management App',
-    description: 'A productivity-focused Flutter app to manage tasks efficiently, including categories, deadlines, and reminders.',
-    technologies: ['Flutter', 'Dart', 'Bloc', 'Firebase', 'Firestore', 'Local Notifications', 'State Management'],
+    description: 'A task app with sign-in: tasks are kept in Firestore and shown day by day, with editing, swipe actions, and a light and a dark theme.',
+    technologies: ['Flutter', 'Dart', 'Provider', 'Firebase Auth', 'Firestore'],
     githubUrl: 'https://github.com/NaderEmad9/task_management',
-    liveUrl: '#',
+    liveUrl: '',
     image: taskmanagerImg
   },
   {
     title: 'Log Analyzer',
-    description: 'A fast, cross-platform log analysis tool for web and desktop. Upload log files, search, filter, and view stats—all offline and dark mode support.',
+    description: 'A log analysis tool for the web and the desktop. Open log files, search and filter them, and see the numbers, all on your own device, with a dark mode.',
     technologies: [
       'React.js',
       'TypeScript',
@@ -35,31 +35,31 @@ export const projectsData = [
       'React Router'
     ],
     githubUrl: 'https://github.com/NaderEmad9/log-analyzer',
-    liveUrl: '#',
+    liveUrl: '',
     image: loganalyzerImg
   },
   {
     title: 'Movies Application',
-    description: 'A beautiful Flutter app displaying trending movies using a public API with search and filtering features.',
-    technologies: ['Flutter', 'Dart', 'TMDB API', 'State Management', 'HTTP', 'Responsive Design'],
+    description: 'A film app on the TMDB API, built by a small team. My part: the search screen, the watch list with saved films, and the main frame of the app. I also worked on the home screen.',
+    technologies: ['Flutter', 'Dart', 'TMDB API', 'Provider', 'HTTP'],
     githubUrl: 'https://github.com/NaderEmad9/movies_application/tree/Development',
-    liveUrl: '#',
+    liveUrl: '',
     image: moviesImg
   },
   {
     title: 'Islamy Application',
-    description: 'An Islamic app built with Flutter that includes prayer times, Quran recitation, Azkar, and dark mode support.',
-    technologies: ['Flutter', 'Dart', 'Provider', 'Responsive Design', 'Local Storage', 'Localization', 'Audio Player'],
+    description: 'The Quran in Arabic, hadith and a tasbih counter, with menus in Arabic and English and a light and a dark theme.',
+    technologies: ['Flutter', 'Dart', 'Provider', 'Local Storage', 'Localization'],
     githubUrl: 'https://github.com/NaderEmad9/islamyapplication',
-    liveUrl: '#',
+    liveUrl: '',
     image: islamyImg
   },
   {
     title: 'E-Commerce App',
-    description: 'A full-featured Flutter e-commerce application with product browsing, cart functionality, and Firebase backend.',
-    technologies: ['Flutter', 'Dart', 'Dio', 'State Management', 'Responsive Design',],
+    description: 'A shopping app on a REST API: sign-up and sign-in, categories, brands, products and a cart, in Clean Architecture. The picture shows its design.',
+    technologies: ['Flutter', 'Dart', 'Bloc', 'Dio', 'Clean Architecture'],
     githubUrl: 'https://github.com/NaderEmad9/E_Commerce',
-    liveUrl: '#',
+    liveUrl: '',
     image: ecommerce
   }
 ];

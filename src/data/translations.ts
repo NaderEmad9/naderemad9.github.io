@@ -9,18 +9,17 @@ export const translations = {
       contact: 'Contact'
     },
     hero: {
-      title: 'Frontend Developer | Flutter & React Specialist',
-      downloadCV: 'Download CV',
+      title: 'Software Engineer | Flutter, React and PostgreSQL',
       contactMe: 'Contact Me',
       scrollDown: 'Scroll to explore'
     },
     about: {
       title: 'About Me',
-      description: `I’m Nader Emad, a passionate Flutter developer with a strong foundation in cross-platform mobile development and growing expertise in modern web technologies like React and TypeScript. I hold a Bachelor's degree in Information Technology and have built multiple full-featured applications using Flutter, showcasing clean architecture, state management, API integration, and scalable design patterns.
+      description: `I'm Nader Emad, a software engineer in Riyadh with about three years of experience. I build apps for phones, the web and the desktop with Flutter, React and TypeScript, and the PostgreSQL databases behind them.
 
-I’m currently focused on expanding my skills in web frontend development, while continuing to deepen my expertise in mobile. I thrive on learning, structure, and building real-world applications that solve problems and deliver smooth user experiences.
+Until November 2026 I was the only developer of a manufacturing company in Riyadh. I built its purchasing system alone, from the first table to release 2.15, in Arabic and English. In 2025 I wrote the sign-in and sign-up screens of a business platform in React.
 
-I’m looking forward to joining a team where I can contribute, grow, and help build meaningful digital products.`
+I have worked as a freelance developer since 2024, and since November 2026 also as an independent sourcing agent. I'm looking for a full-time role in Riyadh or remote.`
     },
     skills: {
       title: 'Skills & Technologies',
@@ -66,22 +65,21 @@ I’m looking forward to joining a team where I can contribute, grow, and help b
       contact: 'تواصل معي'
     },
     hero: {
-      title: 'مطور واجهات أمامية | متخصص Flutter و React',
-      downloadCV: 'تحميل السيرة الذاتية',
+      title: 'مهندس برمجيات | Flutter وReact وPostgreSQL',
       contactMe: 'تواصل معي',
       scrollDown: 'مرر لاستكشاف المزيد'
     },
     about: {
       title: 'نبذة عني',
-      description: `أنا نادر عماد، مطوّر Flutter شغوف أمتلك أساسًا قويًا في تطوير التطبيقات متعددة المنصات، مع تطور مستمر في تقنيات الويب الحديثة مثل React وTypeScript. حاصل على بكالوريوس في تكنولوجيا المعلومات، وقد طوّرت عدة تطبيقات كاملة باستخدام Flutter مع التركيز على الـClean Archtiture، والـState Management، وتكامل الـ APIs، وتصميم واجهات قابلة للتوسع.
+      description: `أنا نادر عماد، مهندس برمجيات في الرياض، ولديّ نحو ثلاث سنوات من الخبرة. أبني تطبيقات للجوال والويب وأجهزة الكمبيوتر باستخدام Flutter وReact وTypeScript، مع قواعد بيانات PostgreSQL التي تعمل عليها.
 
-أعمل حاليًا على توسيع مهاراتي في تطوير الواجهات الأمامية للويب، مع الاستمرار في تعميق خبرتي في مجال الموبايل. أؤمن بأهمية التعلم المنهجي، والعمل المنظم، وتقديم حلول حقيقية وتجارب مستخدم سلسة.
+حتى نوفمبر 2026 كنت المطوّر الوحيد في شركة صناعية بالرياض. بنيت نظام المشتريات فيها وحدي، من أول جدول حتى الإصدار 2.15، بالعربية والإنجليزية. وفي 2025 كتبت شاشات تسجيل الدخول وإنشاء الحساب لمنصة أعمال باستخدام React.
 
-أطمح للانضمام إلى فريق أساهم فيه وأتطور من خلاله، وأسهم في بناء منتجات رقمية مؤثرة.`
+أعمل مطوّرًا مستقلًا منذ 2024، ومنذ نوفمبر 2026 أعمل أيضًا وكيل توريد مستقلًا. أبحث عن وظيفة بدوام كامل في الرياض أو عن بُعد.`
     },
     skills: {
-      title: 'المهارات و التقنيات',
-      motto: 'أتعلم دائماً، أنمو دائماً'
+      title: 'المهارات والتقنيات',
+      motto: 'أتعلّم وأتطوّر باستمرار'
     },
     projects: {
       title: 'المشاريع',
@@ -99,7 +97,7 @@ I’m looking forward to joining a team where I can contribute, grow, and help b
       email: "البريد الإلكتروني",
       phone: "الهاتف / واتساب",
       linkedinDesc: "تواصل معي",
-      githubDesc: "نبذة عن أعمالي",
+      githubDesc: "مشاريعي على GitHub",
       sendMessage: "أرسل رسالة",
       fullName: "الاسم الكامل",
       message: "رسالتك",

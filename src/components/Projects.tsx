@@ -40,7 +40,7 @@ const Projects = () => {
                     </a>
                   )}
                 </CardTitle>
-                <CardDescription>{project.description}</CardDescription>
+                <CardDescription><bdi>{project.description}</bdi></CardDescription>
               </CardHeader>
               <CardContent>
                 <div className="flex flex-wrap gap-2 mb-4">
@@ -63,7 +63,7 @@ const Projects = () => {
                   >
                     <a href={project.githubUrl} target="_blank" rel="noopener noreferrer">
                       <Github className="w-4 h-4 mr-2" />
-                      View Source Code
+                      {language === 'ar' ? 'عرض الكود' : 'View Source Code'}
                     </a>
                   </Button>
                 )}

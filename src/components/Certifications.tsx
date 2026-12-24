@@ -96,7 +96,7 @@ const Certifications = () => {
                 </div>
               </CardHeader>
               <CardContent>
-                <p className="text-gray-600 dark:text-gray-300 mb-3">{cert.description}</p>
+                <p className="text-gray-600 dark:text-gray-300 mb-3"><bdi>{cert.description}</bdi></p>
                 <div className="flex justify-between items-center mt-4">
                   <span className="text-sm text-gray-500">{cert.date}</span>
                   {cert.credentialUrl && (
@@ -107,7 +107,7 @@ const Certifications = () => {
                       className="inline-flex items-center gap-1 px-3 py-1 bg-blue-600 text-white rounded-xl hover:bg-blue-700 transition text-sm font-medium"
                     >
                       <ExternalLink className="w-4 h-4 mr-1" />
-                      View Credential
+                      {language === 'ar' ? 'عرض الشهادة' : 'View Credential'}
                     </a>
                   )}
                 </div>

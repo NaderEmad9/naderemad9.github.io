@@ -11,6 +11,7 @@ const Contact = () => {
   const { toast } = useToast();
   // Fix: add type for t
   const t: Record<string, string> = translations[language]?.contact || {};
+  const needed = (field: string) => language === 'ar' ? 'هذا الحقل مطلوب' : `${field} is required`;
 
   const [formData, setFormData] = useState({
     name: '',
@@ -54,7 +55,7 @@ const Contact = () => {
     } catch (error) {
       toast({
         title: t.errorTitle || "Error",
-        description: "Failed to send message. Please try again.",
+        description: language === 'ar' ? 'تعذّر إرسال الرسالة. حاول مرة أخرى.' : "Failed to send message. Please try again.",
         variant: "destructive"
       });
     } finally {
@@ -198,7 +199,7 @@ const Contact = () => {
                   className={`rounded-xl h-12 bg-background text-foreground border ${submitted && !formData.name ? errorClass : blueFocusClass} border-gray-300 dark:border-gray-600`}
                 />
                 {submitted && !formData.name && (
-                  <div className={errorTextClass}>{t.fullName || "Full Name"} is required</div>
+                  <div className={errorTextClass}>{needed(t.fullName || "Full Name")}</div>
                 )}
               </div>
               
@@ -213,7 +214,7 @@ const Contact = () => {
                   className={`rounded-xl h-12 bg-background text-foreground border ${submitted && !formData.email ? errorClass : blueFocusClass} border-gray-300 dark:border-gray-600`}
                 />
                 {submitted && !formData.email && (
-                  <div className={errorTextClass}>{t.email || "Email"} is required</div>
+                  <div className={errorTextClass}>{needed(t.email || "Email")}</div>
                 )}
               </div>
               
@@ -228,7 +229,7 @@ const Contact = () => {
                   className={`w-full px-4 py-3 rounded-xl h-32 bg-background text-foreground border resize-none focus:outline-none ${submitted && !formData.message ? errorClass : blueFocusClass} border-gray-300 dark:border-gray-600`}
                 />
                 {submitted && !formData.message && (
-                  <div className={errorTextClass}>{t.message || "Message"} is required</div>
+                  <div className={errorTextClass}>{needed(t.message || "Message")}</div>
                 )}
               </div>
               

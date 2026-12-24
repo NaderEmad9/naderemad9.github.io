@@ -1,10 +1,10 @@
 export const certificationsData = [
   {
-    title: "Advanced Flutter Development - Route Academy",
+    title: "Flutter Development Diploma",
     issuer: "Route Academy",
-    description: "Advanced concepts in Flutter including architecture, state management, and production-ready app development.",
+    description: "Flutter development diploma, certified by Route IT Training Center.",
     date: "2024 Sep",
-    credentialUrl: "https://drive.google.com/file/d/1YvBlhWB4q6miNB2KofuUa4I7k_sr8H1k/view?usp=sharing"
+    credentialUrl: ""
   },
   {
     title: "The Complete Flutter Development Guide",
@@ -37,15 +37,15 @@ export const certificationsData = [
   {
     title: "App Design and Development for iOS",
     issuer: "Coursera",
-    description: "Covers iOS app design and development fundamentals using Swift and Xcode.",
+    description: "Covers the fundamentals of iOS app design and development.",
     date: "2024 Nov",
     credentialUrl: "https://drive.google.com/file/d/1iWKr8JAlJ1LkbjCtz2GbV-ZHV_EUA2h1/view?usp=sharing/"
   },
   {
-    title: "EF SET Certificate (C2 Proficiency)",
+    title: "EF SET English Certificate, C2",
     issuer: "EF SET",
-    description: "English language proficiency at C2 proficient level.",
-    date: "2025 may",
+    description: "English test, reading and listening: 72 out of 100, level C2.",
+    date: "2025 May",
     credentialUrl: "https://cert.efset.org/JM5jGj"
   }
 ];

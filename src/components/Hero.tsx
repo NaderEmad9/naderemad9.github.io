@@ -1,6 +1,6 @@
 import React from 'react';
 import { Button } from '@/components/ui/button';
-import { Download, Github, Linkedin, Mail, Sparkles } from 'lucide-react';
+import { Github, Linkedin, Mail, Sparkles } from 'lucide-react';
 import { useLanguage } from './LanguageProvider';
 import MouseAnimation from './MouseAnimation';
 
@@ -40,16 +40,6 @@ const Hero = () => {
 
         {/* CTA Buttons */}
         <div className="flex flex-wrap gap-4 justify-center mb-12">
-          <a
-            href="https://drive.google.com/file/d/1--sFDY-kfeLq-wWJwVvFWXhfarvWKM53/view?usp=share_link"
-            target="_blank"
-            rel="noopener noreferrer"
-            download
-            className="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-xl flex items-center justify-center transition-colors h-[48px]"
-          >
-            <Download className="w-4 h-4 mr-2" />
-            {translations[language].hero.downloadCV}
-          </a>
           <Button
             variant="outline"
             className="px-6 py-3 rounded-xl flex items-center justify-center h-[48px]"
@@ -92,7 +82,7 @@ const Hero = () => {
             </svg>
           </a>
           <a
-            href="mailto:naderemadwork@gmail.com"
+            href="mailto:naderemad961516@gmail.com"
             className="bg-red-500 hover:bg-red-600 text-white p-3 rounded-xl transition-colors duration-300 shadow-lg hover:shadow-xl"
             aria-label="Email"
             target="_blank"
