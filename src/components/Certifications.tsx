@@ -96,9 +96,9 @@ const Certifications = () => {
                 </div>
               </CardHeader>
               <CardContent>
-                <p className="text-gray-600 dark:text-gray-300 mb-3"><bdi>{cert.description}</bdi></p>
+                <p className="text-gray-600 dark:text-gray-300 mb-3"><bdi>{language === 'ar' ? cert.descriptionAr : cert.description}</bdi></p>
                 <div className="flex justify-between items-center mt-4">
-                  <span className="text-sm text-gray-500">{cert.date}</span>
+                  <span className="text-sm text-gray-500">{language === 'ar' ? cert.dateAr : cert.date}</span>
                   {cert.credentialUrl && (
                     <a 
                       href={cert.credentialUrl}

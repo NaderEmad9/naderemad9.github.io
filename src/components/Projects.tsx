@@ -33,14 +33,14 @@ const Projects = () => {
               
               <CardHeader>
                 <CardTitle className="flex items-center justify-between">
-                  {project.title}
+                  {language === 'ar' && project.titleAr ? project.titleAr : project.title}
                   {project.liveUrl && (
                     <a href={project.liveUrl} className="text-gray-600 hover:text-blue-600">
                       <ExternalLink className="w-5 h-5" />
                     </a>
                   )}
                 </CardTitle>
-                <CardDescription><bdi>{project.description}</bdi></CardDescription>
+                <CardDescription><bdi>{language === 'ar' ? project.descriptionAr : project.description}</bdi></CardDescription>
               </CardHeader>
               <CardContent>
                 <div className="flex flex-wrap gap-2 mb-4">
